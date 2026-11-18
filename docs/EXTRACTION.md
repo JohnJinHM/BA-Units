@@ -3,13 +3,30 @@
 This documents the full reverse-engineering result so the pipeline can be
 maintained without re-discovering it.
 
-## Current dump: 1.2.0.3
+## Current dump: 1.2.2.1
 
-The export in `C:/Users/jinha/Desktop/Temp/ba/ExportedProject` contains 24
-tables and 16,687 rows: 540 units, 804 weapons, 2,046 options and 13
-specializations (including the hidden mission-editor row). DLC3 adds Russian
-Guard / Defense Forces (`Specializations.Id = 12`). The table columns and AES
-key/marker are unchanged. The source hash is recorded in `output/manifest.json`.
+The selected-resource export in
+`C:/Users/jinha/Desktop/Temp/ba-refresh-20261118/ExportedProject` contains 24
+tables and 16,805 rows: 545 units, 812 weapons, 2,051 options and 13
+specializations. Compared with 1.2.0.3, five units were added and 26 existing
+unit rows changed. The table columns and AES key/marker are unchanged.
+
+AssetRipper 1.3.12 loaded the installed game (Unity 6000.3.24f1). This build
+contains five `DataBaseCompiled` objects: use the one referenced by
+`ResourceManager.m_Container.databasecompiled` (path ID 52738 in
+`globalgamemanagers.assets`), not the historical copies. The selected object's
+original path is `Assets/Resources/DataBaseCompiled`. Its `/Assets/Yaml` export
+is the source hashed in `output/manifest.json`; `/Assets/Text` supplies the
+`keys`, `eng` and `chi` localization arrays. UI textures were exported through
+`/Assets/Image` as PNGs at their original paths, then processed by the web
+projects' existing asset scripts.
+
+This AssetRipper version cannot parse the new PlayerSettings layout (class
+129), so the game version was read from its raw binary (`1.2.2.1`) and checked
+against the installed game's startup log. The engine version comes from the
+import log and executable product version. The manifest records these sources
+explicitly. VFX and unrelated serialization errors do not prevent extraction
+of the database, localization or required UI textures.
 
 Database extraction decrypts and validates every table before writing any
 output. Missing fields, malformed tables, duplicate IDs or a decryption failure
