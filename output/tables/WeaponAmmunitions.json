@@ -6058,7 +6058,7 @@
   {
     "Id": 1382,
     "UnitId": 303,
-    "WeaponId": 12,
+    "WeaponId": 1042,
     "AmmunitionId": 47,
     "Order": 0,
     "Quantity": 4
@@ -6082,7 +6082,7 @@
   {
     "Id": 1385,
     "UnitId": 304,
-    "WeaponId": 106,
+    "WeaponId": 1043,
     "AmmunitionId": 47,
     "Order": 0,
     "Quantity": 2
@@ -6562,8 +6562,8 @@
   {
     "Id": 1447,
     "UnitId": 307,
-    "WeaponId": 447,
-    "AmmunitionId": 317,
+    "WeaponId": 448,
+    "AmmunitionId": 318,
     "Order": 0,
     "Quantity": 1
   },
@@ -8594,7 +8594,7 @@
   {
     "Id": 1841,
     "UnitId": 301,
-    "WeaponId": 12,
+    "WeaponId": 1042,
     "AmmunitionId": 47,
     "Order": 0,
     "Quantity": 4
@@ -8698,7 +8698,7 @@
   {
     "Id": 1861,
     "UnitId": 362,
-    "WeaponId": 354,
+    "WeaponId": 1044,
     "AmmunitionId": 403,
     "Order": 0,
     "Quantity": 2
@@ -8706,7 +8706,7 @@
   {
     "Id": 1862,
     "UnitId": 363,
-    "WeaponId": 354,
+    "WeaponId": 1044,
     "AmmunitionId": 403,
     "Order": 0,
     "Quantity": 2
@@ -8722,7 +8722,7 @@
   {
     "Id": 1864,
     "UnitId": 103,
-    "WeaponId": 354,
+    "WeaponId": 1044,
     "AmmunitionId": 403,
     "Order": 0,
     "Quantity": 2
@@ -11130,15 +11130,15 @@
   {
     "Id": 2357,
     "UnitId": 419,
-    "WeaponId": 29,
-    "AmmunitionId": 30,
+    "WeaponId": 122,
+    "AmmunitionId": 361,
     "Order": 0,
     "Quantity": 80
   },
   {
     "Id": 2358,
     "UnitId": 419,
-    "WeaponId": 31,
+    "WeaponId": 137,
     "AmmunitionId": 21,
     "Order": 0,
     "Quantity": 24
@@ -12506,8 +12506,8 @@
   {
     "Id": 2587,
     "UnitId": 419,
-    "WeaponId": 167,
-    "AmmunitionId": 100,
+    "WeaponId": 151,
+    "AmmunitionId": 372,
     "Order": 0,
     "Quantity": 30
   },
@@ -17123,7 +17123,7 @@
     "Id": 3506,
     "UnitId": 257,
     "WeaponId": 938,
-    "AmmunitionId": 99,
+    "AmmunitionId": 956,
     "Order": 0,
     "Quantity": 300
   },
@@ -17251,7 +17251,7 @@
     "Id": 3525,
     "UnitId": 143,
     "WeaponId": 938,
-    "AmmunitionId": 99,
+    "AmmunitionId": 956,
     "Order": 0,
     "Quantity": 300
   },
@@ -19014,5 +19014,21 @@
     "AmmunitionId": 941,
     "Order": 0,
     "Quantity": 32
+  },
+  {
+    "Id": 4271,
+    "UnitId": 718,
+    "WeaponId": 751,
+    "AmmunitionId": 358,
+    "Order": 0,
+    "Quantity": 80
+  },
+  {
+    "Id": 4272,
+    "UnitId": 719,
+    "WeaponId": 1,
+    "AmmunitionId": 619,
+    "Order": 0,
+    "Quantity": 100
   }
 ]

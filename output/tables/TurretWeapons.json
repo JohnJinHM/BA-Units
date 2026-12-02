@@ -10254,5 +10254,29 @@
     "Order": 0,
     "WeaponChannel": 0,
     "WeaponPriority": 0
+  },
+  {
+    "Id": 1941,
+    "WeaponId": 1042,
+    "TurretId": 1428,
+    "Order": 0,
+    "WeaponChannel": 2,
+    "WeaponPriority": 0
+  },
+  {
+    "Id": 1942,
+    "WeaponId": 1043,
+    "TurretId": 1429,
+    "Order": 0,
+    "WeaponChannel": 2,
+    "WeaponPriority": 0
+  },
+  {
+    "Id": 1943,
+    "WeaponId": 1044,
+    "TurretId": 1430,
+    "Order": 0,
+    "WeaponChannel": 6,
+    "WeaponPriority": 0
   }
 ]

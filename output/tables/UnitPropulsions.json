@@ -2680,11 +2680,6 @@
     "MobilityId": 1
   },
   {
-    "Id": 937,
-    "UnitId": 486,
-    "MobilityId": 11
-  },
-  {
     "Id": 938,
     "UnitId": 111,
     "MobilityId": 190
@@ -3268,5 +3263,20 @@
     "Id": 1328,
     "UnitId": 711,
     "MobilityId": 248
+  },
+  {
+    "Id": 1335,
+    "UnitId": 486,
+    "MobilityId": 11
+  },
+  {
+    "Id": 1336,
+    "UnitId": 718,
+    "MobilityId": 190
+  },
+  {
+    "Id": 1337,
+    "UnitId": 719,
+    "MobilityId": 11
   }
 ]

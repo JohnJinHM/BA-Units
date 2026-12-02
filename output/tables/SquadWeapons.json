@@ -1657,13 +1657,13 @@
   },
   {
     "Id": 554,
-    "WeaponId": 29,
+    "WeaponId": 122,
     "Order": 0,
     "UnitId": 419
   },
   {
     "Id": 555,
-    "WeaponId": 31,
+    "WeaponId": 137,
     "Order": 0,
     "UnitId": 419
   },
@@ -2017,7 +2017,7 @@
   },
   {
     "Id": 635,
-    "WeaponId": 167,
+    "WeaponId": 151,
     "Order": 0,
     "UnitId": 419
   },
@@ -4330,5 +4330,17 @@
     "WeaponId": 1035,
     "Order": 0,
     "UnitId": 491
+  },
+  {
+    "Id": 1428,
+    "WeaponId": 751,
+    "Order": 0,
+    "UnitId": 718
+  },
+  {
+    "Id": 1429,
+    "WeaponId": 1,
+    "Order": 0,
+    "UnitId": 719
   }
 ]

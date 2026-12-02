@@ -12694,5 +12694,41 @@
     "LeftHorizontalAngle": -180.0,
     "RightHorizontalAngle": 180.0,
     "HorizontalRotationSpeed": 999.0
+  },
+  {
+    "Id": 1428,
+    "Name": "PylonTurret Hellfire Aircraft",
+    "ModelFileName": "Weapon/Hellfire/Hellfire_4",
+    "IsDefault": false,
+    "IsDynamicTurret": false,
+    "ParentTurretId": null,
+    "FullRotation": false,
+    "LeftHorizontalAngle": 0.0,
+    "RightHorizontalAngle": 0.0,
+    "HorizontalRotationSpeed": 0.0
+  },
+  {
+    "Id": 1429,
+    "Name": "PylonTurret Hellfire x2 Aircraft",
+    "ModelFileName": "Weapon/Hellfire/Hellfire_2",
+    "IsDefault": false,
+    "IsDynamicTurret": false,
+    "ParentTurretId": null,
+    "FullRotation": false,
+    "LeftHorizontalAngle": 0.0,
+    "RightHorizontalAngle": 0.0,
+    "HorizontalRotationSpeed": 0.0
+  },
+  {
+    "Id": 1430,
+    "Name": "PylonTurret Stinger ATAS Aircraft",
+    "ModelFileName": "Weapon/ATAS",
+    "IsDefault": false,
+    "IsDynamicTurret": false,
+    "ParentTurretId": null,
+    "FullRotation": false,
+    "LeftHorizontalAngle": 0.0,
+    "RightHorizontalAngle": 0.0,
+    "HorizontalRotationSpeed": 0.0
   }
 ]

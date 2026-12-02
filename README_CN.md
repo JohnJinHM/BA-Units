@@ -2,7 +2,7 @@
 
 以 JSON 格式提取 **游戏《[断箭 (Broken Arrow)](https://store.steampowered.com/app/644960/Broken_Arrow/)》的单位数据**
 
-**当前版本: 1.2.2.1**
+**当前版本: 1.3.0**
 
 由于单位数据加密存储，本项目将其解密并转换为纯文本的 JSON 文件，方便阅读与二次开发。此外，项目还包含了生成这些文件的 Python 脚本，以便更新。
 
@@ -45,15 +45,15 @@
 ### 这是哪个版本的数据？
 
 [`output/manifest.json`](output/manifest.json) 记录本次导出的来源信息，
-取自 `ProjectSettings` 和源文件的哈希值：
+取自游戏启动日志、Unity 播放器版本和源文件哈希：
 
 ```json
-{ "game_version": "1.2.2.1", "data_level": 2, "unity_version": "6000.3.24f1",
-  "extracted_at": "2026-11-18T08:05:30+00:00",
+{ "game_version": "1.3.0", "data_level": 2, "unity_version": "6000.3.24f1",
+  "extracted_at": "2026-12-02T02:37:56+00:00",
   "source_asset": "ExportedProject/Assets/Resources/DataBaseCompiled.asset",
-  "source_sha256": "fa01e1f8a381d89ff740486ecdacacb35bee0a4591623927fd7f4d8f9415147e",
-  "tables": 24, "total_rows": 16805,
-  "row_counts": { "Units": 545, "Weapons": 812, "Options": 2051, "…": 0 } }
+  "source_sha256": "c455083764cc40f693a58228c0f2c6263b4d363284bc1aed70e9305f8672a6b2",
+  "tables": 24, "total_rows": 16829,
+  "row_counts": { "Units": 547, "Weapons": 815, "Options": 2051, "…": 0 } }
 ```
 
 其中 `row_counts` 取自解密后的 `output/tables/*.json`，因此只要数据表已经提取

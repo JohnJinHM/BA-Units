@@ -3,30 +3,37 @@
 This documents the full reverse-engineering result so the pipeline can be
 maintained without re-discovering it.
 
-## Current dump: 1.2.2.1
+## Current dump, game 1.3.0
 
-The selected-resource export in
-`C:/Users/jinha/Desktop/Temp/ba-refresh-20261118/ExportedProject` contains 24
-tables and 16,805 rows: 545 units, 812 weapons, 2,051 options and 13
-specializations. Compared with 1.2.0.3, five units were added and 26 existing
-unit rows changed. The table columns and AES key/marker are unchanged.
+The startup log and the downloaded replay model both identify client 1.3.0.
+UnityPlayer.dll reports 6000.3.24f1. AssetRipper 1.3.12 found five objects named
+`DataBaseCompiled`. The `databasecompiled` entry in the ResourceManager of
+`globalgamemanagers` points to path ID **54830** in `globalgamemanagers.assets`.
+The companion `gameconfig` entry points to **54834**. These IDs apply to this build.
 
-AssetRipper 1.3.12 loaded the installed game (Unity 6000.3.24f1). This build
-contains five `DataBaseCompiled` objects: use the one referenced by
-`ResourceManager.m_Container.databasecompiled` (path ID 52738 in
-`globalgamemanagers.assets`), not the historical copies. The selected object's
-original path is `Assets/Resources/DataBaseCompiled`. Its `/Assets/Yaml` export
-is the source hashed in `output/manifest.json`; `/Assets/Text` supplies the
-`keys`, `eng` and `chi` localization arrays. UI textures were exported through
-`/Assets/Image` as PNGs at their original paths, then processed by the web
-projects' existing asset scripts.
+The selected export in `C:/Users/jinha/Desktop/Temp/ba-refresh-20261201/ExportedProject`
+contains the database YAML, UTF-8 language arrays, UI textures and fonts.
+The manifest hashes the exported YAML bytes. All 24 table fields decrypted and
+the validator checked 16,829 rows, table joins and the combined database.
 
-This AssetRipper version cannot parse the new PlayerSettings layout (class
-129), so the game version was read from its raw binary (`1.2.2.1`) and checked
-against the installed game's startup log. The engine version comes from the
-import log and executable product version. The manifest records these sources
-explicitly. VFX and unrelated serialization errors do not prevent extraction
-of the database, localization or required UI textures.
+| Compared with 1.2.2.1 | New rows | Changed existing rows |
+|---|---:|---:|
+| Units | 2 | 0 |
+| Weapons | 3 | 30 |
+| Ammunitions | 1 | 44 |
+| Options | 0 | 12 |
+
+Both new units, ESTSOF Officer (718) and USMC Officer (719), have
+`DisplayInArmory=false`. The updated tables include firing intervals, ammunition
+supply costs and Su-25SM pylon options. For example, the guided 227 mm HE row's
+`SupplyCost` changed from 165 to 660. Specialization and transport availability
+rows are identical across these two builds.
+
+The shipped `keys`, `eng` and `chi` TextAssets each have 5,571 entries. Against
+the previous export, 60 keys entered the base arrays and 631 left, including
+628 starting with `dlc_3_`. The published maps follow the current base arrays.
+AssetRipper also reported errors for unrelated Unity objects. This selected
+export does not depend on those objects.
 
 Database extraction decrypts and validates every table before writing any
 output. Missing fields, malformed tables, duplicate IDs or a decryption failure

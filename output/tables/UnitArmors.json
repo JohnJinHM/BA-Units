@@ -2242,7 +2242,7 @@
   {
     "Id": 745,
     "UnitId": 419,
-    "ArmorId": 83
+    "ArmorId": 278
   },
   {
     "Id": 748,
@@ -3578,5 +3578,15 @@
     "Id": 1437,
     "UnitId": 710,
     "ArmorId": 519
+  },
+  {
+    "Id": 1449,
+    "UnitId": 718,
+    "ArmorId": 323
+  },
+  {
+    "Id": 1450,
+    "UnitId": 719,
+    "ArmorId": 323
   }
 ]

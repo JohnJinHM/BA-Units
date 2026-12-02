@@ -5603,23 +5603,23 @@
     "Id": 877,
     "DeathPriority": 3,
     "ModelFileName": "RU_Gornostrelki_Granade",
-    "PrimaryWeaponId": 29,
-    "SpecialWeaponId": 31,
+    "PrimaryWeaponId": 122,
+    "SpecialWeaponId": 137,
     "UnitId": 419
   },
   {
     "Id": 878,
     "DeathPriority": 2,
     "ModelFileName": "RU_Gornostrelki_Granade",
-    "PrimaryWeaponId": 29,
-    "SpecialWeaponId": 31,
+    "PrimaryWeaponId": 122,
+    "SpecialWeaponId": 137,
     "UnitId": 419
   },
   {
     "Id": 879,
     "DeathPriority": 3,
     "ModelFileName": "RU_Gornostrelki_Officer",
-    "PrimaryWeaponId": 29,
+    "PrimaryWeaponId": 122,
     "SpecialWeaponId": 0,
     "UnitId": 419
   },
@@ -5627,7 +5627,7 @@
     "Id": 880,
     "DeathPriority": 2,
     "ModelFileName": "RU_Gornostrelki_MG",
-    "PrimaryWeaponId": 167,
+    "PrimaryWeaponId": 151,
     "SpecialWeaponId": 0,
     "UnitId": 419
   },
@@ -5635,7 +5635,7 @@
     "Id": 881,
     "DeathPriority": 2,
     "ModelFileName": "RU_Gornostrelki_MG",
-    "PrimaryWeaponId": 167,
+    "PrimaryWeaponId": 151,
     "SpecialWeaponId": 0,
     "UnitId": 419
   },
@@ -5643,7 +5643,7 @@
     "Id": 882,
     "DeathPriority": 2,
     "ModelFileName": "RU_Gornostrelki_rifle",
-    "PrimaryWeaponId": 29,
+    "PrimaryWeaponId": 122,
     "SpecialWeaponId": 0,
     "UnitId": 419
   },
@@ -9166,5 +9166,21 @@
     "PrimaryWeaponId": 74,
     "SpecialWeaponId": 0,
     "UnitId": 713
+  },
+  {
+    "Id": 1663,
+    "DeathPriority": 0,
+    "ModelFileName": "DLC2_ESTSOF_rifle5",
+    "PrimaryWeaponId": 751,
+    "SpecialWeaponId": 0,
+    "UnitId": 718
+  },
+  {
+    "Id": 1664,
+    "DeathPriority": 0,
+    "ModelFileName": "US_Marine_officer",
+    "PrimaryWeaponId": 1,
+    "SpecialWeaponId": 0,
+    "UnitId": 719
   }
 ]

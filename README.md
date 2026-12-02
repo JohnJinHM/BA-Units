@@ -2,7 +2,7 @@
 
 Extract clean, readable JSON of **unit data from the game [Broken Arrow](https://store.steampowered.com/app/644960/Broken_Arrow/)**.
 
-**Current Build: 1.2.2.1**
+**Current Build: 1.3.0**
 
 The game ships its unit database encrypted inside its assets. This project decrypts
 it and turns it into plain JSON files you can read, diff, or build tools on top of —
@@ -47,15 +47,15 @@ The field names match the game's own data model, so a row looks like this:
 ### Which game build is this?
 
 [`output/manifest.json`](output/manifest.json) records the build provenance,
-read from `ProjectSettings` and a hash of the source asset:
+using the game startup log, Unity player version and source asset hash:
 
 ```json
-{ "game_version": "1.2.2.1", "data_level": 2, "unity_version": "6000.3.24f1",
-  "extracted_at": "2026-11-18T08:05:30+00:00",
+{ "game_version": "1.3.0", "data_level": 2, "unity_version": "6000.3.24f1",
+  "extracted_at": "2026-12-02T02:37:56+00:00",
   "source_asset": "ExportedProject/Assets/Resources/DataBaseCompiled.asset",
-  "source_sha256": "fa01e1f8a381d89ff740486ecdacacb35bee0a4591623927fd7f4d8f9415147e",
-  "tables": 24, "total_rows": 16805,
-  "row_counts": { "Units": 545, "Weapons": 812, "Options": 2051, "…": 0 } }
+  "source_sha256": "c455083764cc40f693a58228c0f2c6263b4d363284bc1aed70e9305f8672a6b2",
+  "tables": 24, "total_rows": 16829,
+  "row_counts": { "Units": 547, "Weapons": 815, "Options": 2051, "…": 0 } }
 ```
 
 The `row_counts` block is filled in from the decrypted `output/tables/*.json`, so
